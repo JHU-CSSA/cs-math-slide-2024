@@ -1,0 +1,49 @@
+\frametitle{数学系选课参考}
+对于寻求数学系BA学位的同学，数学系最低毕业标准如下：
+^^I^^I\begin{center}
+^^I^^I^^I\begin{scriptsize}
+^^I^^I^^I^^I\begin{tikzpicture}
+^^I^^I^^I^^I^^I\draw[line width=0.5pt, CSSAcolor] (0,0) -- (0,-1.5);
+^^I^^I^^I^^I^^I\draw[line width=0.5pt, CSSAcolor] (-3.5,-1.5) -- (0,-1.2) -- (3.5,-1.5);
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\draw[line width=0.5pt, CSSAcolor] (0,-2.3) -- (-4.5,-2.75);
+^^I^^I^^I^^I^^I\draw[line width=0.5pt, CSSAcolor] (-1.5,-2.75) -- (0,-2.3) -- (1.5,-2.75);
+^^I^^I^^I^^I^^I\draw[line width=0.5pt, CSSAcolor] (4.5,-2.75) -- (3.5,-2.3) -- (1.5,-2.75);
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 110pt]{110.106/8 Calculus I (4)}{0,0}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 110pt]{110.107/9 Calculus II (4)}{0,-0.75}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 80pt]{110.201 Linear Algebra (4)}{0,-1.5}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 80pt]{110.202 Calculus III (4)}{3.5,-1.5}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 80pt]{110.302 Differential Equations (4)}{-3.5,-1.5}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 75pt]{110.304 Elementary Number Theory (4)}{-4.5,-2.75}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 75pt]{110.311 Methods of Complex Analysis (4)}{4.5,-2.75}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 75pt]{110.401 Intro. to Abstract Algebra (4)}{-1.5,-2.75}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I^^I
+^^I^^I^^I^^I^^I\begin{class}[text width = 75pt]{110.405 Real Analysis I (Writing) (4)}{1.5,-2.75}
+^^I^^I^^I^^I^^I\end{class}
+^^I^^I^^I^^I\end{tikzpicture}
+^^I^^I^^I\end{scriptsize}
+^^I^^I\end{center}
+^^I^^I\vfill
+^^I^^I\begin{footnotesize}
+^^I^^I^^I\begin{itemize}
+^^I^^I^^I^^I\item 其中$304$、$401$和$405$为数学证明课。405可满足写作要求。
+^^I^^I^^I^^I\item 数学系要求两节与数学相关的非数学系课程，包含物理、化学、应用数学、哲学或CS等方向。
+^^I^^I^^I^^I\item 对于荣誉学位(Honors Degree)，高阶课需完成407,411-2,415-6，及一节额外的400级的课程。
+^^I^^I^^I\end{itemize}
+^^I^^I\end{footnotesize}

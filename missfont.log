@@ -1,0 +1,11 @@
+mktexpk --mfmode / --bdpi 600 --mag 1+57/600 --dpi 657 uniyou8e
+mktextfm FandolHei/OT
+mktextfm FandolHei/OT
+mktextfm FandolHei/OT
+mktextfm FandolHei/BI/OT
+mktextfm FandolHei/OT
+mktextfm FandolHei/B/OT
+mktextfm FandolHei/OT
+mktextfm FandolHei/I/OT
+mktextfm FandolHei/OT
+mktextfm FandolHei/OT

@@ -1,0 +1,840 @@
+%Document Class
+\documentclass[aspectratio=169]{beamer}
+\usetheme{Frankfurt}
+
+%Chinese and Font Support
+\usepackage[fontset=mac]{ctex}
+\usefonttheme{professionalfonts}
+\usepackage[utf8]{inputenc}
+\usepackage{fontspec} 
+\usefonttheme{serif}
+
+%Packages
+\usepackage{amsfonts}  
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{array}
+\usepackage{color}
+\usepackage{extarrows}
+\usepackage[T1]{fontenc}
+\usepackage{framed}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{mathtools}
+\usepackage{pgfplots}
+\usepackage[nodisplayskipstretch]{setspace}
+\usepackage{wrapfig}
+\usepackage{tikz-cd}
+\usepackage{url}
+\usepackage[simplified]{pgf-umlcd}
+\usepackage{xcolor}
+\usepackage{qrcode}
+
+%Color Setting
+\definecolor{CSSAcolor}{RGB}{176, 46, 46}
+\setbeamercolor*{palette primary}{use=structure,fg=white,bg=CSSAcolor}
+\setbeamercolor{item projected}{bg=CSSAcolor}
+\setbeamercolor{local structure}{fg=CSSAcolor}
+\setbeamercolor{block title}{bg=CSSAcolor!30,fg=black}
+\setbeamercolor{block body}{bg=CSSAcolor!5,fg=black}
+\setbeamercolor{block title example}{fg=CSSAcolor!30!black, bg=CSSAcolor!20}
+\setbeamercolor{block body example}{bg=CSSAcolor!10}
+\setbeamercolor{block title alerted}{fg=white,bg=CSSAcolor}
+\setbeamercolor{block body alerted}{bg=CSSAcolor!5,fg=black}
+\setbeamercolor{section in toc}{fg=CSSAcolor}
+\setbeamercolor{subsection in toc}{fg=CSSAcolor!40!black}
+\setbeamercolor{caption name}{fg=CSSAcolor}
+
+%Shaded Color
+\definecolor{shadecolor}{RGB}{241, 241, 255}
+\definecolor{darkblue}{RGB}{18, 51, 95}
+
+%Tikz
+\usetikzlibrary{patterns}
+\pgfplotsset{compat=1.15}
+\setstretch{1}
+\usetikzlibrary{cd}
+\usetikzlibrary{babel}
+
+\setbeamertemplate{footline}[text line]{%
+	{\begin{tabular}{p{0.55\textwidth}}
+		\\
+	\end{tabular} \begin{tikzpicture}
+		\draw (-0.25,0) node[left] {\begin{tabular}{r}
+				\footnotesize \color{darkblue} \textbf{约翰霍普金斯大学中国学生学者联合会} \\
+				\footnotesize \color{darkblue} \textbf{2024 新生见面会}
+		\end{tabular}};
+		\node (pic) at (0,0) {\includegraphics[height=25pt]{CSSA}};
+	\end{tikzpicture}}
+}
+
+\setbeamertemplate{navigation symbols}{}
+
+\begin{document}
+	\beamertemplatenavigationsymbolsempty
+	\title{%
+		{\textbf{计算机科学、数学专业方向推荐}}\\\vspace{5pt}%
+		\normalsize{JHUCSSA 2024年新生见面会 -- 北京本科场}}
+	\author{%
+		郭思远 (James), %
+		周天 (Tian)}
+	\institute{约翰斯·霍普金斯大学 (Johns Hopkins University)}
+	\date{2024年7月7日}
+	\setlength{\abovedisplayskip}{3pt}
+	\setlength{\belowdisplayskip}{3pt}
+	\section*{前言}
+	
+	{\setbeamercolor{background canvas}{bg=darkblue}
+	\setbeamercolor{author}{fg=white}
+	\setbeamercolor{institute}{fg=white}
+	\setbeamercolor{date}{fg=white}
+	\setbeamercolor{normal text}{fg=white}
+	\usebeamercolor[fg]{normal text}
+	\setbeamertemplate{footline}[text line]{%
+		{\begin{tabular}{p{0.55\textwidth}}
+				\\
+			\end{tabular} \begin{tikzpicture}
+				\draw (-0.25,0) node[left] {\begin{tabular}{r}
+						\footnotesize \color{white} \textbf{约翰霍普金斯大学中国学生学者联合会} \\
+						\footnotesize \color{white} \textbf{2024 新生见面会}
+				\end{tabular}};
+				\node (pic) at (0,0) {\includegraphics[height=25pt]{CSSA}};
+		\end{tikzpicture}}
+	}
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	
+	\begin{frame}
+		\begin{center}
+			\large\textbf{本段分享的幻灯片可由下方链接下载:}\\\vspace{20pt}
+			\qrcode[height=75pt]{https://jhu-cssa.github.io/cs-math-slide-2024/slide.pdf}\\\vspace{20pt}
+			\texttt{https://jhu-cssa.github.io/cs-math-slide-2024/slide.pdf}
+		\end{center}
+	\end{frame}
+	
+	}
+	
+	\begin{frame}{目录:}
+		今天分享的主题在计算机科学和数学方向的选课推荐，希望这份分享能帮助到大家。
+		\tableofcontents
+	\end{frame}
+	
+	\section{计算机科学专业}
+	
+	\begin{frame}{计算机科学(CS)系}
+		计算机科学(Computer Science)是很多本科学生选择作为专业的学科，对于本科生提供如下学位：
+		\begin{columns}
+			\begin{column}{0.65\textwidth}
+				\begin{itemize}
+					\item 理学士学位 BS Degree
+					\item 文学士学位 BA Degree
+					\item 副修科目 Minor Degree
+					\item 理学士、理硕士(本硕连读)学位\\
+					BS/MS (Combined) Degree
+				\end{itemize}
+			\end{column}
+			\begin{column}{0.3\textwidth}
+				\centering
+				\includegraphics[width=\linewidth]{cs_major}
+			\end{column}
+		\end{columns}
+		\begin{alertblock}{\textbf{注意}：完成不同的学位的时间有差异}
+			\begin{center}
+				\begin{tabular}{c | >{\centering\arraybackslash}p{0.2\textwidth} | >{\centering\arraybackslash}p{0.2\textwidth} | >{\centering\arraybackslash}p{0.2\textwidth} }
+					学位 & BS或BA & Minor & BS和MS\\
+					\hline
+					获得学位时间（通常） & 3$\sim$4年 & 以主专业为准 & 约5年
+				\end{tabular}
+			\end{center}
+		\end{alertblock}
+	\end{frame}
+	
+	\begin{frame}{BS/BA专业对比}
+		BS学位要求更多的计算机科学课程，而BA学位将侧重于外语和写作科目的课程。两个专业均需要共计120个学分。以下是BS/BA学位对比：
+		\begin{block}{}
+			\begin{columns}
+				\begin{column}{0.35\textwidth}
+					\centering
+					\textbf{BS学位}\\
+					\begin{tabular}{l r}
+						学科 & 学分\\
+						\hline
+						计算机科学 & 40\\
+						数学 & 16\\
+						基础科学 & 8\\
+						人文、社科 & 18\\
+						写作课程$^{\ast}$ & 2节\\
+						选修课 & 38 \\
+						& \\
+					\end{tabular}
+				\end{column}
+				\begin{column}{0.35\textwidth}
+					\centering
+					\textbf{BA学位}\\
+					\begin{tabular}{l r}
+						学科 & 学分\\
+						\hline
+						计算机科学 & 33\\
+						数学 & 16\\
+						基础科学 & 8\\
+						人文、社科 & 18\\
+						外语 & 6\\
+						写作课程$^{\ast}$ & 4节\\
+						选修课 & 39 \\
+					\end{tabular}
+				\end{column}
+			\end{columns}
+		\end{block}
+		\vfill
+		\begin{footnotesize}
+			$\ast$ 写作课程要求可与其他要求重合，例如人文、社科和选修课。
+		\end{footnotesize}
+	\end{frame}
+	
+	\subsection{计算机科学(CS)系毕业需求}
+	
+	\begin{frame}{计算机课程需求}
+		对于BS/BA需要的计算机科学方向学分，学分方向如下：
+		\begin{exampleblock}{}
+			\begin{enumerate}
+				\item 计算机伦理(Ethics)：1或3学分
+				\item 核心课程(Cores)：17学分
+				\item 基础课程(Foundations)：3或4学分
+				\item 高阶课程(Upper Level): 12学分
+				\item CS选修(Electives)：补满至40(BS)或33(BA)学分
+			\end{enumerate}
+		\end{exampleblock}
+		\vfill
+		\begin{block}{\textbf{计算机科学系选课特点}:}
+			\begin{itemize}
+				\item 专业的学分要求不是很高，很多专业课报名会\underline{比较困难}，选课时应做长线考虑。
+			\end{itemize}
+		\end{block}
+	\end{frame}
+	
+	\begin{frame}{伦理、基础课程}
+		\begin{center}
+			\begin{columns}
+				\begin{column}{0.2\textwidth}
+					\includegraphics[width=\textwidth]{ethics.jpg}
+				\end{column}
+				\begin{column}{0.6\textwidth}
+					对于伦理(Ethics)，BA没有伦理课要求，BS的同学需要在以下两门中选择一门：
+					\begin{exampleblock}{}
+						\begin{small}
+							\begin{itemize}
+								\item 601.104 Computer Ethics (1)
+								\vspace{-3pt}
+								\item 601.124 Ethics of AI and Automation (3)
+							\end{itemize}
+						\end{small}
+					\end{exampleblock}
+				\end{column}
+			\end{columns}
+		\end{center}
+		
+		\vfill
+		
+		\qquad 关于基础(Foundations)，同学们需要选择以下两种搭配的一种：\vspace{-8pt}
+		\begin{center}
+			\begin{columns}
+				\begin{column}{0.6\textwidth}
+					\begin{exampleblock}{}
+						\begin{small}
+							\begin{itemize}
+								\item 601.230 Math Found. for CS (4)
+								\vspace{-8pt}
+								\begin{center}
+									或
+								\end{center}
+								\vspace{-10pt}
+								\item 553.171/172 (Honors) Discrete Math (不计学分)
+								\vspace{-3pt}
+								\item 601.431 Theory of Computation (3)
+							\end{itemize}
+						\end{small}
+					\end{exampleblock}
+				\end{column}
+				\begin{column}{0.2\textwidth}
+					\vspace{6pt}
+					\includegraphics[width=\textwidth]{graph-theory}
+				\end{column}
+			\end{columns}
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}{核心课程}
+		对于核心(Cores)课程，选课有向图如下：
+		\begin{center}
+			\begin{scriptsize}
+				\begin{tikzpicture}
+					\draw[line width=0.5pt, CSSAcolor] (0,-0.75) -- (-4,-1.5);
+					\draw[line width=0.5pt, CSSAcolor] (0,-0.75) -- (0,-3);
+					\draw[line width=0.5pt, CSSAcolor] (0,-0.75) -- (4,-1.5);
+					
+					\draw[line width=0.5pt, CSSAcolor] (-4,-2.25) -- (-4,-3);
+					\draw[line width=0.5pt, CSSAcolor] (-4,-2.25) -- (0,-3);
+					\draw[line width=0.5pt, CSSAcolor] (4,-2.25) -- (0,-3);
+					
+					\begin{class}[text width = 120pt]{500.112/113/114 Gateway JAVA/Python/Matlab (3)}{0,0}
+					\end{class}
+					
+					\begin{class}[text width = 80pt]{601.220 Interm. Programming (4)}{-4,-1.5}
+					\end{class}
+					
+					\begin{class}[text width = 80pt]{601.226 Data Structures (4)}{0,-1.5}
+					\end{class}
+					
+					\begin{class}[text width = 80pt]{601.230 Math Found. for CS (4)}{4,-1.5}
+					\end{class}
+					
+					\begin{class}[text width = 80pt]{601.229 Computer Sys. Fund. (3)}{-4,-3}
+					\end{class} 
+					
+					\begin{class}[text width = 80pt]{601.433 Intro. Algorithms (3)}{0,-3}
+					\end{class}
+				\end{tikzpicture}
+			\end{scriptsize}
+		\end{center}
+		\vfill
+		\begin{footnotesize}
+			\begin{itemize}
+				\item AP CS A的5分可以替代\texttt{500.112/113/114} Gateway Computing.
+				\item \texttt{553.171/172} (Honors) Discrete Mathmatics可以替代\texttt{601.230} Math Foundation for CS.
+			\end{itemize}
+		\end{footnotesize}
+	\end{frame}
+	
+	\begin{frame}{高阶和选修课程}
+		\begin{columns}
+			\begin{column}{0.25\textwidth}
+				\centering
+				\includegraphics[width=0.85\textwidth]{AI_photo.jpeg}\\
+				\includegraphics[width=0.85\textwidth]{software.jpeg}\\
+				\includegraphics[width=0.85\textwidth]{cv.jpeg}
+			\end{column}
+			\begin{column}{0.75\textwidth}
+				高阶(Upper Level)指除\texttt{601.433} Intro. Algo. \underline{以外}的 \texttt{300}级别或更高的课程。学生可根据兴趣补全选修课所需的学分。
+				\begin{center}
+					\scalebox{0.9}{
+					\begin{tikzpicture}
+						\fill[CSSAcolor!30] (0,0) circle (30pt);
+						\fill[CSSAcolor!20] (1.25,1.25) circle (30pt);
+						\fill[CSSAcolor!40] (2.5,0) circle (30pt);
+						\fill[CSSAcolor!30] (3.75,1.25) circle (30pt);
+						
+						\begin{small}
+							\draw (0,0) node {\begin{tabular}{c}
+									机器学习 \\ (ML)
+							\end{tabular}};
+							\draw (1.25,1.25) node {\begin{tabular}{c}
+									操作系统\\ (OS)
+							\end{tabular}};
+							\draw (2.5,0) node {\begin{tabular}{c}
+									面向对象\\ 编程 \\ (OOP)
+							\end{tabular}};
+							\draw (3.75,1.25) node {\begin{tabular}{c}
+									计算机视觉\\ (CV)
+							\end{tabular}};
+							\draw (5,0) node {\begin{tabular}{c}
+									等...
+							\end{tabular}};
+						\end{small}
+					\end{tikzpicture}
+					}
+				\end{center}
+				\vfill
+				对于BS学位的学生，同时需完成一节团队(Team)的课程，方向包含且不限于软件开发、增强现实、人工智能、生物应用。
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}{计算机科学的大方向课程相关}
+		\begin{block}{\textbf{人工智能方向}:}
+			\vspace{-5pt}
+			\begin{small}
+				\begin{columns}
+					\begin{column}{0.725\textwidth}
+						\begin{itemize}
+							\item \texttt{475} Machine Learning 机器学习, 
+							\item \texttt{482} Machine Learning: Deep Learning 机器学习：深度学习,
+							\item \texttt{461} Computer Vision 计算机视觉,
+							\item \texttt{465} Natural Language Processing 自然语言处理.
+						\end{itemize}
+					\end{column}
+					\begin{column}{0.225\textwidth}
+						\includegraphics[width=\columnwidth]{do-u-like-ml}
+					\end{column}
+				\end{columns}
+			\end{small}
+		\end{block}
+		\begin{block}{\textbf{软件方向}:}
+			\vspace{-5pt}
+			\begin{small}
+				\begin{columns}
+					\begin{column}{0.8\textwidth}
+						\begin{itemize}
+							\item \texttt{280} Full Stack Javascript 全栈 JavaScript, 
+							\item \texttt{290} User Interfaces and Mobile Applications 用户界面和手机软件,
+							\item \texttt{421} Object Oriented Software Engineering 面向对象软件工程.
+						\end{itemize}
+					\end{column}
+					\begin{column}{0.15\textwidth}
+						\includegraphics[width=0.8\columnwidth]{bear-working}
+					\end{column}
+				\end{columns}
+			\end{small}
+		\end{block}
+	\end{frame}
+	
+	\begin{frame}{其他学科需求}
+		\begin{center}
+			\begin{columns}
+				\begin{column}{0.175\textwidth}
+					\includegraphics[width=\textwidth]{cs-math.jpeg}
+				\end{column}
+				\begin{column}{0.75\textwidth}
+					数学方面，完成CS专业需要：
+					\begin{enumerate}
+						\item 微积分1和2 (或AP Calculus AB/BC替换)
+						\item 线性代数 (\texttt{110.201/212} 或 \texttt{553.291})
+						\item 概率统计 (\texttt{553.211/311} 或 (\texttt{553.420}和\texttt{553.430}))
+					\end{enumerate}
+				\end{column}
+			\end{columns}
+			
+			\begin{columns}
+				\begin{column}{0.75\textwidth}
+					科学方面，完成CS需要8分的基础科学物理、化学、生物学分(含实验)，且可以由AP替换。
+				\end{column}
+				\begin{column}{0.175\textwidth}
+					\includegraphics[width=\textwidth]{cs-science.jpeg}
+				\end{column}
+			\end{columns}
+			
+			\begin{columns}
+				\begin{column}{0.175\textwidth}
+					\includegraphics[width=\textwidth]{cs-ss.jpg}
+				\end{column}
+				\begin{column}{0.75\textwidth}
+					人文社科方面，需要6节(共计18分)的课程，其中可以包含写作课程。
+				\end{column}
+			\end{columns}
+		\end{center}
+	\end{frame}
+	
+	\subsection{选课陷阱}
+	
+	\begin{frame}{选课陷阱}
+		\footnotesize 一、警惕时间冲撞、先决条件等冲突。
+		\begin{columns}
+			\begin{column}{0.25\columnwidth}
+				\centering\includegraphics[width=0.9\columnwidth]{crash.jpg}
+			\end{column}
+			\begin{column}{0.75\columnwidth}
+				\vspace{-5pt}
+				\begin{scriptsize}
+					\begin{exampleblock}{\textbf{案例一}：撞课带来的巨大不便}
+						数数(化名)是数学和CS专业的学生，因未在大一选择CS基础课数据结构，而该课在大二和数学的专业课相撞，不得不继续拖延，从而错过了很多课程的先决条件。
+					\end{exampleblock}
+				\end{scriptsize}
+			\end{column}
+		\end{columns}
+		\vspace{5pt}
+		\footnotesize 二、谨记毕业需求，防止意外报错课程。
+		\begin{columns}
+			\begin{column}{0.25\columnwidth}
+				\centering\includegraphics[width=0.9\columnwidth]{wrongway.jpeg}
+			\end{column}
+			\begin{column}{0.75\columnwidth}
+				\vspace{-5pt}
+				\begin{scriptsize}
+					\begin{exampleblock}{\textbf{案例二}：意外报上了错误的课导致麻烦}
+						宅宅(化名)在没有APCSA学分的情况下，意外的报名了Bootcamp编程课，但是导致无法报名Gateway编程课。从而需要单独联系SEAM以报名毕业需要的课程。
+					\end{exampleblock}
+				\end{scriptsize}
+			\end{column}
+		\end{columns}
+		\vspace{5pt}
+		\footnotesize 三、对于相关专业，注意上课顺序。
+		\begin{columns}
+			\begin{column}{0.25\columnwidth}
+				\centering\includegraphics[width=0.9\columnwidth]{order.png}
+			\end{column}
+			\begin{column}{0.75\columnwidth}
+				\vspace{-5pt}
+				\begin{scriptsize}
+					\begin{exampleblock}{\textbf{案例三}：不懂选课顺序，被迫选到更难的课}
+						应应(化名)学习AMS和CS，在大一下报名了计算机数学基础。此课不被AMS认可，且应应同时无法报名AMS需要的离散数学，不得不去报名更难的图论或密码学。
+					\end{exampleblock}
+				\end{scriptsize}
+			\end{column}
+		\end{columns}
+		\vfill
+	\end{frame}
+	
+	\begin{frame}{选课陷阱（继续）}
+		\footnotesize 四、对于远期的规划要清晰，防止无法撤销的选课。
+		\begin{columns}
+			\begin{column}{0.25\columnwidth}
+				\centering\includegraphics[width=0.9\columnwidth]{uturn.jpeg}
+			\end{column}
+			\begin{column}{0.75\columnwidth}
+				\vspace{-5pt}
+				\begin{scriptsize}
+					\begin{exampleblock}{\textbf{案例四}：曾经的我对水课爱答不理，现在的它是我高攀不起}
+						统统(化名)钟爱概率论，义无反顾地报名了单独的统计课。而被教授``摧残''了一个学期后，统统对统计失去了信心，但是也无法报名相对简单的、单学期的概率统计了。
+					\end{exampleblock}
+				\end{scriptsize}
+			\end{column}
+		\end{columns}
+		\vspace{5pt}
+		\footnotesize 五、对于热门课程和专业，作出备选方案。
+		\begin{columns}
+			\begin{column}{0.25\columnwidth}
+				\centering\includegraphics[width=0.9\columnwidth]{full.jpg}
+			\end{column}
+			\begin{column}{0.75\columnwidth}
+				\vspace{-5pt}
+				\begin{scriptsize}
+					\begin{exampleblock}{\textbf{案例五}：难以置信，我的课还没报就满了}
+						鼠鼠(化名)痴迷于机器学习，看中了深度学习这门课。为此，鼠鼠认真规划了课表。但是这门课爆火，在大四报名当天就排到了几十个的waitlist。鼠鼠不幸成为了备胎。
+					\end{exampleblock}
+				\end{scriptsize}
+			\end{column}
+		\end{columns}
+		\vspace{5pt}
+		\footnotesize 六、警惕专业锁课，尤其是WSE的锁课政策。
+		\begin{columns}
+			\begin{column}{0.25\columnwidth}
+				\centering\includegraphics[width=0.9\columnwidth]{locked-out.jpg}
+			\end{column}
+			\begin{column}{0.75\columnwidth}
+				\vspace{-5pt}
+				\begin{scriptsize}
+					\begin{exampleblock}{\textbf{案例六}：这一世，我要早早加入CS系}
+						西西(化名)想要加入CS系，但是没有申请。选课前，西西发现IP要等两周才允许非专业的同学报名，而加入专业的申请在一周前就关闭了。西西不得不重新规划课表。
+					\end{exampleblock}
+				\end{scriptsize}
+			\end{column}
+		\end{columns}
+		\vfill
+	\end{frame}
+	
+	\subsection{计算机科学(CS)系报名}
+	
+	\begin{frame}{加入计算机科学系}
+		\begin{center}
+			\includegraphics[width=0.35\linewidth]{cs_photo}
+		\end{center}
+		相信很多同学都有意向加入CS系，请自行了解更多信息：
+		\begin{enumerate}
+			\item 在\url{www.cs.jhu.edu}，查阅心仪项目的需求，
+			\item 前往\url{ucredit.me}或部门\texttt{excel}表格，拟定一份4年计划，
+			\item 联系\url{www.cs.jhu.edu/~joanne/}并提交4年计划，
+			\item 通过之后，在SIS上面进行专业申请，便可加入CS专业。
+		\end{enumerate}
+	\end{frame}
+	
+	\begin{frame}{选择计算机科学系}
+		\begin{center}
+			\begin{columns}
+				\begin{column}{0.55\textwidth}
+					计算机科学作为一项``技能''是重要的，学习的过程也是有挑战的，其中也有很多机会：
+					\begin{center}
+						\begin{tikzpicture}
+							\fill[CSSAcolor!30] (0,0) circle (25pt);
+							\fill[CSSAcolor!20] (1.25,1.25) circle (25pt);
+							\fill[CSSAcolor!40] (2.5,0) circle (25pt);
+							
+							\draw (0,0) node {\begin{tabular}{c}
+									实习
+							\end{tabular}};
+							\draw (1.25,1.25) node {\begin{tabular}{c}
+									科研
+							\end{tabular}};
+							\draw (2.5,0) node {\begin{tabular}{c}
+									助教
+							\end{tabular}};
+							\draw (3.75,1.25) node {\begin{tabular}{c}
+									等
+							\end{tabular}};
+						\end{tikzpicture}
+					\end{center}
+					\begin{itemize}
+						\item Hopkins CS系官网：\url{cs.jhu.edu}，
+						\item Leetcode 刷题：\url{leetcode.com}
+					\end{itemize}
+				\end{column}
+				\begin{column}{0.4\textwidth}
+					\begin{figure}
+						\centering
+						\includegraphics[width=0.85\linewidth]{pain_scale_cs}
+						\caption{数数(化名)总结的CS痛度表}
+					\end{figure}
+				\end{column}
+			\end{columns}
+		\end{center}
+	\end{frame}
+	
+	\section{应用数学和数学专业}
+	
+	\subsection{应用数学和数学专业对比}
+	\begin{frame}{应用数学和数学专业}
+		\begin{block}{}
+			\centering
+			\begin{small}
+				\begin{tabular}{ >{\centering\arraybackslash}p{0.4\textwidth} | >{\centering\arraybackslash}p{0.4\textwidth}}
+					AMS & Math\\
+					\hline
+					属于WSE，毕业要求宽松 & 属于KSAS，毕业要求严格$^\ast$\\
+					\hline
+					毕业要求课程数量较多 & 毕业要求课程数量相对少\\
+					\hline
+					课程以计算和应用为主 & 课程以理论和证明为主\\
+					\hline
+					很适用金融、商科的预备 & 适用数学方向PhD等项目\\
+					\hline
+					相较于外校理论要求低 & 相较于外校应用要求低
+				\end{tabular}
+			\end{small}
+		\end{block}
+		\begin{center}
+			\begin{columns}
+				\begin{column}{0.2\textwidth}
+					\begin{flushright}
+						\includegraphics[width=0.8\linewidth]{math_photo}
+					\end{flushright}
+				\end{column}
+				\begin{column}{0.65\textwidth}
+					应用数学(Applied Mathematics and Statistics)系和数学(Mathematics)系是JHU数学相关的部门，也是很多同学选择搭配的双专业。
+				\end{column}
+			\end{columns}
+		\end{center}
+		\vfill
+		\begin{footnotesize}
+			$\ast$ 根据可靠消息，KSAS学院有计划继续提高毕业难度。
+		\end{footnotesize}
+	\end{frame}
+	
+	\begin{frame}[fragile]{数学系选课参考}
+		对于寻求数学系BA学位的同学，数学系最低毕业标准如下：
+		\begin{center}
+			\begin{scriptsize}
+				\begin{tikzpicture}
+					\draw[line width=0.5pt, CSSAcolor] (0,0) -- (0,-1.5);
+					\draw[line width=0.5pt, CSSAcolor] (-3.5,-1.5) -- (0,-1.2) -- (3.5,-1.5);
+					
+					\draw[line width=0.5pt, CSSAcolor] (0,-2.3) -- (-4.5,-2.75);
+					\draw[line width=0.5pt, CSSAcolor] (-1.5,-2.75) -- (0,-2.3) -- (1.5,-2.75);
+					\draw[line width=0.5pt, CSSAcolor] (4.5,-2.75) -- (3.5,-2.3) -- (1.5,-2.75);
+					
+					\begin{class}[text width = 110pt]{110.106/8 Calculus I (4)}{0,0}
+					\end{class}
+					
+					\begin{class}[text width = 110pt]{110.107/9 Calculus II (4)}{0,-0.75}
+					\end{class}
+					
+					\begin{class}[text width = 80pt]{110.201 Linear Algebra (4)}{0,-1.5}
+					\end{class}
+					
+					\begin{class}[text width = 80pt]{110.202 Calculus III (4)}{3.5,-1.5}
+					\end{class}
+					
+					\begin{class}[text width = 80pt]{110.302 Differential Equations (4)}{-3.5,-1.5}
+					\end{class}
+					
+					\begin{class}[text width = 75pt]{110.304 Elementary Number Theory (4)}{-4.5,-2.75}
+					\end{class} 
+					
+					\begin{class}[text width = 75pt]{110.311 Methods of Complex Analysis (4)}{4.5,-2.75}
+					\end{class}
+					
+					\begin{class}[text width = 75pt]{110.401 Intro. to Abstract Algebra (4)}{-1.5,-2.75}
+					\end{class} 
+					
+					\begin{class}[text width = 75pt]{110.405 Real Analysis I (Writing) (4)}{1.5,-2.75}
+					\end{class}
+				\end{tikzpicture}
+			\end{scriptsize}
+		\end{center}
+		\vfill
+		\begin{footnotesize}
+			\begin{itemize}
+				\item 其中$304$、$401$和$405$为数学证明课。405可满足写作要求。
+				\item 数学系要求两节与数学相关的非数学系课程，包含物理、化学、应用数学、哲学或CS等方向。
+				\item 对于荣誉学位(Honors Degree)，高阶课需完成407,411-2,415-6，及一节额外的400级的课程。
+			\end{itemize}
+		\end{footnotesize}
+	\end{frame}
+	
+	\begin{frame}{应用数学系选课参考}
+		\begin{center}
+			\includegraphics[width=0.75\linewidth]{math-bd.png}
+		\end{center}
+		\hspace{40pt} 应用数学系的学位课程需求较多，大致课程方向如下：
+		\begin{center}
+			\begin{small}
+				\begin{tabular}{r l | r}
+					\multicolumn{2}{c |}{课程方向} & 学分(分)\\
+					\hline
+					Calculus & 微积分 & 12\\
+					Linear Algebra & 线性代数 & 4\\
+					Differential Equations & 微分方程 & 3$\sim$4\\
+					Comput. Lang. \& Program. & 计算机程序 & 3$\sim$4\\
+					Comput. \& Numerical Math. & 计算数学 & 4\\
+					Discrete Math. & 离散数学 & 4\\
+					Probability \& Statistics & 概率统计 & 8\\
+					Optimization & 优化 & 4\\
+					Area of Focus & 专精 & 6$\sim$8
+				\end{tabular}
+			\end{small}
+		\end{center}
+	\end{frame}
+	
+	\subsection{第一节数学课}
+	\begin{frame}{第一节数学课}
+		\begin{alertblock}{利用Placement Exam决定}
+			假期中，数学系会在Canvas进行线上数学能力测试，内容相对应\texttt{AP Calculus AB}和\texttt{BC}的大纲。
+			\begin{itemize}
+				\item 详情请访问\url{mathematics.jhu.edu/undergraduate/placement-process/}。
+				\item 考试仅为参考标准，达标AP/IB/A-Level要求即可报名。
+			\end{itemize}
+		\end{alertblock}
+		\vfill
+		\begin{center}
+			\includegraphics[width=0.33\textwidth]{exam.jpg}
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}{第一节数学课（继续）}
+		\begin{block}{\textbf{常见的第一节数学课}：}
+			\begin{small}
+				\begin{itemize}
+					\vspace{-5pt}
+					\item \texttt{AS.110.108/109} Calculus 1 \& 2. 微积分: 对于没有AP Calculus AB/BC学分的同学是很多专业必须选修的课程。
+					\vspace{-5pt}
+					\item \texttt{AS.110.201} Linear Algebra. 线性代数: 矩阵、分解及应用等。
+					\vspace{-5pt}
+					\item \texttt{AS.110.202} Calculus 3. 多元微积分: 偏导数、多元积分、格林定理等。有线性代数的基础会学的更透彻，但没有强制要求。
+					\vspace{-5pt}
+					\item \texttt{AS.110.302} Differential Equations. 常微分方程: 求解，以计算为主。有线性代数的基础会学的更透彻，但没有强制要求。
+				\end{itemize}
+			\end{small}
+		\end{block}
+		\textbf{有挑战性的第一节数学课}（涉及证明，难度偏高）:\\
+		\begin{small}
+			\begin{itemize}
+				\vspace{-5pt}
+				\item \texttt{AS.110.113} Honors Single Variable Calculus. 荣耀单元微积分: 可以在一学期内完成微积分1和2的需求。
+				\vspace{-5pt}
+				\item \texttt{AS.110.212} Honors Linear Algebra. 荣耀线性代数: 从``抽象代数'' 的角度介绍很多线性代数的本质。
+			\end{itemize}
+		\end{small}
+	\end{frame}
+	
+	\begin{frame}{第一节数学课（继续）}
+		\begin{center}
+			\begin{small}
+				\begin{block}{\textbf{常见的第一节AMS课}：}
+					\begin{enumerate}
+						\item \texttt{EN.553.171/2} (Honors) Discrete Mathematics. (荣耀)离散数学: 对于数学证明的简介，提及证明逻辑、归纳法，以及简易的数论和图论。是AMS入门证明课，涉及的证明难度通常不会太高。想挑战自己的同学可以尝试荣耀版本。
+						\item \texttt{EN.553.291} Linear Algebra and Differential Equations. 线性代数和微分方程: 涉及部分线性代数的证明和应用以及少量微分方程。不可同时满足AMS的两项要求。
+					\end{enumerate}
+				\end{block}
+			\end{small}
+			\vfill
+			\begin{columns}
+				\begin{column}{0.25\columnwidth}
+					\centering\includegraphics[width=\columnwidth]{fighting.jpeg}
+				\end{column}
+				\begin{column}{0.7\columnwidth}
+					\begin{small}
+						注意：JHU的数学系和应用数学系的关系不太融洽。部分课程可能不相互认可。在选课前可与相关学科系的本科系主任(Director of Undergraduate Studies, DUS)沟通。
+					\end{small}
+				\end{column}
+			\end{columns}
+		\end{center}
+	\end{frame}
+	
+	\subsection{选课之路}
+	
+	\begin{frame}{选课之路}
+		第一学期的选课是重要的，过于困难的选择会打压对学科的兴趣，而过于简单的科目可能会影响后期的进度。
+		\begin{alertblock}{\textbf{巧用Add Block探究最佳选课计划}:}
+			在不确定课程难度时，可以利用前两周的时间重新选课。
+			\begin{center}
+				\vspace{-5pt}
+				\scalebox{0.9}{
+				\begin{tikzpicture}
+					\fill[CSSAcolor!30] (0,0) circle (30pt);
+					\fill[CSSAcolor!20] (2,0) circle (30pt);
+					\fill[CSSAcolor!40] (4,0) circle (30pt);
+					\fill[CSSAcolor!30] (6,0) circle (30pt);
+					
+					\begin{small}
+						\draw (0,0) node {\begin{tabular}{c}
+								办公时间 \\ (Office Hour)
+						\end{tabular}};
+						\draw (2,0) node {\begin{tabular}{c}
+								课程大纲\\ (Syllabus)
+						\end{tabular}};
+						\draw (4,0) node {\begin{tabular}{c}
+								学长、学姐 \\ (Peers)
+						\end{tabular}};
+						\draw (6,0) node {\begin{tabular}{c}
+								专业网站 \\ (Major \\ Website)
+						\end{tabular}};
+					\end{small}
+				\end{tikzpicture}
+				}
+			\end{center}
+		\end{alertblock}
+		了解课程更多的信息应经常访问系的相关网站：
+		\begin{center}
+			\vspace{-8pt}
+			\begin{columns}
+				\begin{column}{0.4\linewidth}
+					\begin{itemize}
+						\item 数学系：\url{math.jhu.edu}
+					\end{itemize}
+				\end{column}
+				\begin{column}{0.4\linewidth}
+					\begin{itemize}
+						\item 应用数学系：\url{ams.jhu.edu}
+					\end{itemize}
+				\end{column}
+			\end{columns}
+		\end{center}
+		\begin{footnotesize}
+			注意: 这些专业有BA/MA(4年)或BS/MS(5年)等本硕连读项目/提前毕业/海外交换的机会。
+		\end{footnotesize}
+	\end{frame}
+	
+	\section*{总结和习题}
+	\begin{frame}{总结}
+		在今天有限的时间里，希望这些内容对大家能有所帮助，祝愿大家大学学业顺利。
+		\begin{center}
+			\includegraphics[width=\textwidth]{gate.jpg}
+		\end{center}
+		\begin{alertblock}{还有问题吗？}
+			如果有任何疑问，欢迎大家在稍后的Q\&A环节提问现场嘉宾。
+		\end{alertblock}
+	\end{frame}
+	
+	\begin{frame}{习题}
+		我们将下列练习留给读者进行思考：
+		\begin{enumerate}
+			\item 列出你想涉猎的所有专业。
+			\item 规划你想要完成的专业和项目。你对混合学位(Combined Degree)或双/三专业感兴趣吗？你想要参加交换项目或者提前毕业吗？
+			\item 毫不不意外的是，Hopkins每一个系都有自己系的官网。请访问你有意向的所以专业，并尝试拟定一份独属你的学业计划吧！\\
+			额外任务：在你的学业计划中预留一些额外的位置，以防突发的撞课等情况的发生。
+			\item 由习题3，确定你下个学期的选课。
+			\item 试证明：Hopkins的学生存在双专业的机会，且这样的机会不唯一。\\
+			提示：找到至少两套双专业规划并拟定一份四年计划。
+		\end{enumerate}
+	\end{frame}
+	
+\end{document}
